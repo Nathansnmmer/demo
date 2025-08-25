@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "Git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git",
+        "--repository",
+        "d:\\mcpdemo\\demo"
+      ],
+      "env": {}
+    }
+  }
+}
